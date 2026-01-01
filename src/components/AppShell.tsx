@@ -1,4 +1,5 @@
 ﻿import { NavLink, Outlet } from 'react-router-dom';
+import { ToastHost } from './ToastHost';
 
 const navItems = [
   { to: '/today', label: 'Today' },
@@ -43,6 +44,7 @@ export function AppShell() {
           <Outlet />
         </main>
       </div>
+      <ToastHost />
     </div>
   );
 }
